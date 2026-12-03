@@ -1,0 +1,1 @@
+StoryExplainer Studio Pro is a desktop app packaged with the Desktop Bridge. It needs runFullTrust to run its desktop program, to start its bundled video encoder (shipped inside the package) as a separate process when the user exports a video, and to open the pictures and audio files the user chooses from any folder. It makes no network connections.

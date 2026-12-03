@@ -1,0 +1,77 @@
+StoryExplainer Studio Pro — third-party software notices
+==========================================================
+
+StoryExplainer Studio Pro (c) 2026 Jotech includes the following open-source software,
+unmodified. Each component keeps its own licence; the full texts are included.
+
+Python 3.13 — Python Software Foundation License (PSF-2.0). Copyright (c) 2001 Python Software Foundation.
+
+Qt 6 and Qt for Python (PySide6 6.12, Shiboken6) — GNU Lesser General Public License v3 (LGPL-3.0).
+  The Qt libraries are separate, unmodified dynamic libraries (DLL files in Lib\site-packages\PySide6)
+  that can be replaced with a compatible build. Source: https://download.qt.io/official_releases/
+  and https://code.qt.io/cgit/pyside/pyside-setup.git/ . Qt Multimedia uses FFmpeg libraries (LGPL-2.1+).
+  Licence texts: LICENSES\Qt-and-Qt-for-Python\LGPL-3.0.txt and GPL-3.0.txt.
+
+FFmpeg 9.1 (LGPL build without GPL components) — GNU Lesser General Public License v2.1 or later.
+  Shipped unmodified as separate programs (ffmpeg\ffmpeg.exe, ffmpeg\ffprobe.exe) with their libraries;
+  the app only starts them as separate processes. Built by conda-forge
+  (https://github.com/conda-forge/ffmpeg-feedstock); source: https://ffmpeg.org/download.html .
+  On request, Jotech provides the corresponding source of the shipped FFmpeg version for three years;
+  use the support contact shown on the app's Store page.
+  H.264 video is encoded with the Windows system encoder (Media Foundation) or OpenH264 (BSD-2-Clause, Cisco).
+
+Native libraries (conda-forge builds), by package:
+  - aom 3.15.3 — BSD-2-Clause
+  - bzip2 1.0.8 — bzip2-1.0.6
+  - cairo 1.18.6 — LGPL-2.1-only OR MPL-1.1
+  - ffmpeg 9.1.0 — LGPL-2.1-or-later
+  - fontconfig 2.18.4 — MIT
+  - fribidi 1.0.18 — LGPL-2.1-or-later
+  - gdk-pixbuf 2.44.8 — LGPL-2.1-or-later
+  - graphite2 1.3.15 — LGPL-2.0-or-later
+  - icu 79.1 — MIT
+  - lame 4.0 — LGPL-2.0-only
+  - libbrotlicommon 1.2.1 — MIT
+  - libbrotlidec 1.2.1 — MIT
+  - libbrotlienc 1.2.1 — MIT
+  - libdav1d7 1.5.5 — BSD-2-Clause
+  - libexpat 2.11.0 — MIT
+  - libffi 3.7.0 — MIT
+  - libfreetype6 2.15.0 — GPL-2.0-only OR FTL
+  - libglib 2.90.2 — LGPL-2.1-or-later
+  - libharfbuzz 15.2.0 — MIT
+  - libhwy 1.4.0 — Apache-2.0 OR BSD-3-Clause
+  - libiconv 1.18 — LGPL-2.1-only
+  - libintl 0.22.5 — LGPL-2.1-or-later
+  - libjpeg-turbo 3.2.1 — IJG AND BSD-3-Clause AND Zlib
+  - libjxl 0.13.0 — BSD-3-Clause
+  - liblzma 5.8.3 — 0BSD
+  - libmpdec 4.0.0 — BSD-2-Clause
+  - libogg 1.3.5 — BSD-3-Clause
+  - libopus 1.6.1 — BSD-3-Clause
+  - libpango 1.58.2 — LGPL-2.1-or-later
+  - libpng 1.6.59 — zlib-acknowledgement
+  - librsvg 2.62.4 — LGPL-2.1-or-later
+  - libvorbis 1.3.7 — BSD-3-Clause
+  - libwebp-base 1.6.0 — BSD-3-Clause
+  - libxml2-16 2.15.4 — MIT
+  - libzlib 1.3.2 — Zlib
+  - mpg123 1.33.7 — LGPL-2.1-only
+  - openh264 2.7.0 — BSD-2-Clause
+  - openssl 3.6.5 — Apache-2.0
+  - pcre2 10.49 — BSD-3-Clause
+  - pixman 0.46.4 — MIT
+  - python 3.13.18 — Python-2.0
+  - svt-av1 4.3.0 — BSD-2-Clause
+  - vc14_runtime 14.52.37029 — LicenseRef-MicrosoftVisualCpp2015-2022Runtime
+  - vcomp14 14.52.37029 — LicenseRef-MicrosoftVisualCpp2015-2022Runtime
+
+Full licence texts are in the LICENSES folder of the installation.
+
+Fonts — SIL Open Font License 1.1: Inter (The Inter Project Authors), Noto Sans Arabic (The Noto Project Authors),
+Cairo (The Cairo Project Authors), Amiri (The Amiri Project Authors). Licence texts: LICENSES\*-OFL.txt.
+
+Icons — Fluent UI System Icons, MIT License, Copyright (c) 2020 Microsoft Corporation.
+Licence text: LICENSES\FluentUI-System-Icons-MIT.txt.
+
+The app icon, the sample-story illustrations and the sample music are original works made for this app.
