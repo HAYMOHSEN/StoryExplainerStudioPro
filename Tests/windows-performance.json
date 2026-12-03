@@ -1,0 +1,18 @@
+[
+  {
+    "scenes": 7,
+    "timeline_seconds": 0.00015709991566836834,
+    "preview_median_ms": 1.1658999137580395,
+    "preview_max_ms": 32.8810999635607,
+    "working_set_MiB": 67.18359375,
+    "peak_working_set_MiB": 77.68359375
+  },
+  {
+    "scenes": 2000,
+    "timeline_seconds": 0.01299029984511435,
+    "preview_median_ms": 1.055650063790381,
+    "preview_max_ms": 23.752599954605103,
+    "working_set_MiB": 69.82421875,
+    "peak_working_set_MiB": 80.3515625
+  }
+]

@@ -1,0 +1,6 @@
+Windows x64 release build 1.0.1
+layout: 1523 files, 232.7 MB
+checked 143 binaries
+RESULT: PASS
+Package creation succeeded.
+Package extraction succeeded.

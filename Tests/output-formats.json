@@ -1,0 +1,50 @@
+[
+  {
+    "preset": "landscape_1080",
+    "width": 1920,
+    "height": 1080,
+    "duration": 3.0,
+    "encode_seconds": 8.453000000212342,
+    "frame_mean_absolute_error": 5.351859246399177
+  },
+  {
+    "preset": "landscape_720",
+    "width": 1280,
+    "height": 720,
+    "duration": 3.0,
+    "encode_seconds": 1.7809999999590218,
+    "frame_mean_absolute_error": 5.397487702546297
+  },
+  {
+    "preset": "landscape_2160",
+    "width": 3840,
+    "height": 2160,
+    "duration": 3.0,
+    "encode_seconds": 7.469000000040978,
+    "frame_mean_absolute_error": 5.278057765882202
+  },
+  {
+    "preset": "vertical_1080",
+    "width": 1080,
+    "height": 1920,
+    "duration": 3.0,
+    "encode_seconds": 2.281999999890104,
+    "frame_mean_absolute_error": 5.588482992541152
+  },
+  {
+    "preset": "square_1080",
+    "width": 1080,
+    "height": 1080,
+    "duration": 3.0,
+    "encode_seconds": 1.968000000109896,
+    "frame_mean_absolute_error": 5.531887002743485
+  },
+  {
+    "preset": "portrait_1080",
+    "width": 1080,
+    "height": 1350,
+    "duration": 3.0,
+    "encode_seconds": 2.7339999999385327,
+    "frame_mean_absolute_error": 5.548327389117513
+  }
+]

@@ -1,0 +1,2 @@
+Previous candidate: PASS. Partial run: FALSE. Kit: 10.0.28000.2957.
+Final offline-policy package: rerun pending. Windows elevation was canceled.

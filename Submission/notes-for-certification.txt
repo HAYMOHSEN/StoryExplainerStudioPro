@@ -1,0 +1,17 @@
+StoryExplainer Studio Pro makes narrated story and explainer videos from pictures, narration and captions. It works fully offline; no account or sign-in is needed.
+
+Quick test (about 3 minutes):
+1. Start the app. On first start a short welcome window asks for language and theme; press Start.
+2. On the start screen choose "Open the sample story". A seven-scene project opens with pictures, captions and music.
+3. Press Play (or Space) to preview. Select any scene to edit it on the right.
+4. Press "Export video" (top right). Tick one or more formats and press Export. When it finishes, "Show in folder" opens the video (default folder: Videos\StoryExplainer Studio).
+
+Built-in self-test: Help (the question-mark button, top right) > "Check this computer" runs every part of the app, including a short test export, and reports the result in a few seconds.
+
+Microphone: used only when the user opens a scene's Record window and presses Record. It is optional; everything else works without a microphone. If access is blocked in Windows privacy settings the app explains this and offers a button that opens those settings.
+
+runFullTrust: the app is a packaged desktop app. It starts its bundled video encoder (FFmpeg, LGPL build, shipped unmodified inside the package in the "ffmpeg" folder) as a separate process to make the video, and it reads pictures and audio from folders the user chooses.
+
+Network: the app makes no network connections. Help opens the bundled privacy policy. Contact support opens the default e-mail program when chosen.
+
+File type: .storyproj (project files) opens in the app.

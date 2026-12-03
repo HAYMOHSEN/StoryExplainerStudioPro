@@ -1,0 +1,8 @@
+PASS ffmpeg 9.1 Copyright (c) 2000-2026 the FFmpeg d
+PASS encoder Windows
+PASS temp 
+PASS folders 
+PASS fonts Inter, Noto Sans Arabic
+PASS audio 2 / 2
+PASS export 3.1s → 1.2s
+RESULT: PASS
